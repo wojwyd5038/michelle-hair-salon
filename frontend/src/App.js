@@ -363,7 +363,7 @@ function Contact() {
             <div className="flex gap-4">
               <Mail className="text-[#B67C52] mt-1 flex-shrink-0" size={20} />
               <div>
-                <a href="mailto:michellehairsalon@gmail.com" className="text-[#2A2A2A] hover:text-[#B67C52] transition-colors" data-testid="email-link">michellehairsalon@gmail.com</a>
+                <a href="mailto:michelle.fryzjer@gmail.com" className="text-[#2A2A2A] hover:text-[#B67C52] transition-colors" data-testid="email-link">michelle.fryzjer@gmail.com</a>
               </div>
             </div>
             <div className="pt-6 border-t border-[#2A2A2A]/10">
