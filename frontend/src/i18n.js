@@ -1,0 +1,200 @@
+import i18n from "i18next";
+import { initReactI18next } from "react-i18next";
+
+const resources = {
+  pl: {
+    translation: {
+      nav: { home: "Start", services: "Usługi", expert: "Ekspert", gallery: "Galeria", reviews: "Opinie", contact: "Kontakt", book: "Umów wizytę", call: "Zadzwoń" },
+      hero: {
+        eyebrow: "Salon fryzjerski • Legnica",
+        title: "Włosy, które pokochasz każdego dnia",
+        subtitle: "Profesjonalna koloryzacja, precyzyjne strzyżenia i metamorfozy stworzone z myślą o Tobie.",
+        cta1: "Umów wizytę", cta2: "Zadzwoń teraz",
+        trust1: "Oceny od zadowolonych klientek", trust2: "Indywidualne konsultacje", trust3: "Profesjonalna wiedza fryzjerska",
+      },
+      why: {
+        title: "Dlaczego klientki wybierają Michelle",
+        subtitle: "Trzy rzeczy, które wyróżniają nasz salon",
+        c1t: "Indywidualne konsultacje", c1d: "Najpierw słuchamy — potem tworzymy fryzurę dopasowaną wyłącznie do Ciebie.",
+        c2t: "Ekspercka koloryzacja", c2d: "Piękny, trwały kolor dobrany do Twojej karnacji i stylu życia.",
+        c3t: "Zdrowe włosy", c3d: "Profesjonalne techniki i porady, które dbają o włosy długo po wizycie.",
+      },
+      expert: {
+        eyebrow: "Poznaj eksperta",
+        title: "Doświadczenie, któremu możesz zaufać",
+        body: "Klientki cenią Alesię za profesjonalizm, głęboką wiedzę o pielęgnacji włosów oraz efekty, które wyglądają pięknie tygodnie po wizycie.",
+        b1: "Specjalistka koloryzacji", b2: "Precyzyjne strzyżenia", b3: "Konsultacje zdrowia włosów", b4: "Indywidualne porady stylizacyjne",
+        cta: "Umów konsultację",
+      },
+      services: {
+        title: "Usługi",
+        subtitle: "Każda usługa zaczyna się od rozmowy",
+        s1t: "Strzyżenia", s1d: "Precyzyjne cięcia dopasowane do Twoich rysów i stylu życia.",
+        s2t: "Koloryzacja", s2d: "Autorskie formuły kolorów i profesjonalne techniki.",
+        s3t: "Metamorfozy", s3d: "Korygowanie koloru i kompleksowa zmiana wizerunku.",
+        s4t: "Konsultacja pielęgnacji", s4d: "Profesjonalne porady dopasowane do typu i celów Twoich włosów.",
+        book: "Umów",
+      },
+      gallery: { title: "Efekty naszej pracy", subtitle: "Zobacz prawdziwe metamorfozy z naszego salonu", all: "Wszystkie", color: "Koloryzacja", salon: "Salon", video: "Wideo" },
+      reviews: {
+        title: "Klientki kochają swoje efekty",
+        subtitle: "Prawdziwe opinie naszych klientek",
+        stats1: "98% zadowolenia", stats2: "Setki udanych metamorfoz", stats3: "Zaufanie kobiet z Legnicy",
+      },
+      cta: { title: "Gotowa na metamorfozę włosów?", subtitle: "Umów konsultację i odkryj, co potrafi spersonalizowana ekspertyza fryzjerska.", btn: "Umów wizytę", call: "Zadzwoń" },
+      contact: { title: "Kontakt", address: "Złotoryjska 134/2, 59-220 Legnica", phone: "Telefon", hours: "Godziny otwarcia", hoursVal: "Pon–Pt: 9:00 – 19:00\nSob: 9:00 – 15:00\nNd: Zamknięte", directions: "Wyznacz trasę", follow: "Obserwuj nas" },
+      form: {
+        title: "Umów wizytę",
+        subtitle: "Wypełnij formularz, oddzwonimy aby potwierdzić termin",
+        name: "Imię i nazwisko", phone: "Telefon", email: "Email (opcjonalnie)", service: "Usługa", date: "Preferowana data", time: "Preferowana godzina", message: "Dodatkowe informacje",
+        submit: "Wyślij zgłoszenie", sending: "Wysyłanie...",
+        success: "Dziękujemy! Skontaktujemy się wkrótce.", error: "Wystąpił błąd. Spróbuj ponownie lub zadzwoń.",
+        choose: "Wybierz usługę",
+      },
+      footer: { rights: "Wszelkie prawa zastrzeżone.", tagline: "Salon fryzjerski • Legnica" },
+    },
+  },
+  en: {
+    translation: {
+      nav: { home: "Home", services: "Services", expert: "Expert", gallery: "Gallery", reviews: "Reviews", contact: "Contact", book: "Book now", call: "Call" },
+      hero: {
+        eyebrow: "Hair Salon • Legnica",
+        title: "Hair you'll love every day",
+        subtitle: "Professional coloring, precision cuts, and personalized hair transformations designed around you.",
+        cta1: "Book Your Appointment", cta2: "Call Now",
+        trust1: "Rated by happy clients", trust2: "Personalized consultations", trust3: "Professional hair expertise",
+      },
+      why: {
+        title: "Why clients choose Michelle",
+        subtitle: "Three things that set our salon apart",
+        c1t: "Personalized consultations", c1d: "We listen first, then create a look tailored specifically to you.",
+        c2t: "Expert hair coloring", c2d: "Beautiful, long-lasting color customized to your features and lifestyle.",
+        c3t: "Healthy hair focus", c3d: "Techniques and advice that keep your hair healthy long after your visit.",
+      },
+      expert: {
+        eyebrow: "Meet the expert",
+        title: "Expertise you can trust",
+        body: "Clients consistently praise Alesia for her professionalism, deep knowledge of hair care, and ability to create results that remain beautiful weeks after the appointment.",
+        b1: "Hair coloring specialist", b2: "Precision cutting", b3: "Hair health consultation", b4: "Personalized styling advice",
+        cta: "Book a consultation",
+      },
+      services: {
+        title: "Services", subtitle: "Every service starts with a conversation",
+        s1t: "Haircuts", s1d: "Precision cuts designed around your features and lifestyle.",
+        s2t: "Hair coloring", s2d: "Custom color formulations and professional techniques.",
+        s3t: "Transformations", s3d: "Corrective coloring and complete image refreshes.",
+        s4t: "Hair care consultation", s4d: "Professional advice tailored to your hair type and goals.",
+        book: "Book",
+      },
+      gallery: { title: "Our results", subtitle: "Real transformations from our salon", all: "All", color: "Coloring", salon: "Salon", video: "Videos" },
+      reviews: { title: "Clients love their results", subtitle: "Real feedback from our clients", stats1: "98% Client satisfaction", stats2: "Hundreds of transformations", stats3: "Trusted by women across Legnica" },
+      cta: { title: "Ready for your hair transformation?", subtitle: "Book your consultation and discover the difference personalized hair expertise makes.", btn: "Book Appointment", call: "Call" },
+      contact: { title: "Contact", address: "Złotoryjska 134/2, 59-220 Legnica", phone: "Phone", hours: "Opening hours", hoursVal: "Mon–Fri: 9:00 – 19:00\nSat: 9:00 – 15:00\nSun: Closed", directions: "Get directions", follow: "Follow us" },
+      form: {
+        title: "Book an appointment", subtitle: "Fill in the form and we'll call you back to confirm",
+        name: "Full name", phone: "Phone", email: "Email (optional)", service: "Service", date: "Preferred date", time: "Preferred time", message: "Additional notes",
+        submit: "Send request", sending: "Sending...",
+        success: "Thank you! We'll be in touch soon.", error: "Something went wrong. Please try again or call us.",
+        choose: "Choose a service",
+      },
+      footer: { rights: "All rights reserved.", tagline: "Hair Salon • Legnica" },
+    },
+  },
+  de: {
+    translation: {
+      nav: { home: "Start", services: "Leistungen", expert: "Expertin", gallery: "Galerie", reviews: "Bewertungen", contact: "Kontakt", book: "Termin buchen", call: "Anrufen" },
+      hero: {
+        eyebrow: "Friseursalon • Legnica",
+        title: "Haare, die Sie jeden Tag lieben werden",
+        subtitle: "Professionelle Coloration, Präzisionsschnitte und persönliche Haar-Transformationen — auf Sie zugeschnitten.",
+        cta1: "Termin buchen", cta2: "Jetzt anrufen",
+        trust1: "Bewertet von zufriedenen Kundinnen", trust2: "Persönliche Beratung", trust3: "Professionelle Haar-Expertise",
+      },
+      why: {
+        title: "Warum Kundinnen Michelle wählen", subtitle: "Drei Dinge, die unseren Salon auszeichnen",
+        c1t: "Persönliche Beratung", c1d: "Wir hören zuerst zu — dann gestalten wir einen Look nur für Sie.",
+        c2t: "Experten-Coloration", c2d: "Schöne, langanhaltende Farbe, abgestimmt auf Ihren Typ und Lebensstil.",
+        c3t: "Gesundes Haar", c3d: "Techniken und Tipps, die Ihr Haar lange nach dem Besuch gesund halten.",
+      },
+      expert: {
+        eyebrow: "Lernen Sie die Expertin kennen", title: "Erfahrung, der Sie vertrauen können",
+        body: "Kundinnen loben Alesia für ihre Professionalität, ihr tiefes Wissen über Haarpflege und Ergebnisse, die Wochen nach dem Termin noch wunderschön aussehen.",
+        b1: "Spezialistin für Coloration", b2: "Präzisionsschnitte", b3: "Beratung zur Haargesundheit", b4: "Persönliche Styling-Tipps",
+        cta: "Beratung buchen",
+      },
+      services: {
+        title: "Leistungen", subtitle: "Jeder Service beginnt mit einem Gespräch",
+        s1t: "Haarschnitte", s1d: "Präzisionsschnitte, abgestimmt auf Ihre Züge und Ihren Lebensstil.",
+        s2t: "Coloration", s2d: "Individuelle Farbrezepturen und professionelle Techniken.",
+        s3t: "Transformationen", s3d: "Korrekturcoloration und komplette Image-Veränderungen.",
+        s4t: "Haarpflege-Beratung", s4d: "Professionelle Beratung passend zu Haartyp und Zielen.",
+        book: "Buchen",
+      },
+      gallery: { title: "Unsere Ergebnisse", subtitle: "Echte Transformationen aus unserem Salon", all: "Alle", color: "Coloration", salon: "Salon", video: "Videos" },
+      reviews: { title: "Kundinnen lieben ihre Ergebnisse", subtitle: "Echtes Feedback unserer Kundinnen", stats1: "98% Zufriedenheit", stats2: "Hunderte Transformationen", stats3: "Vertraut von Frauen in Legnica" },
+      cta: { title: "Bereit für Ihre Haar-Transformation?", subtitle: "Buchen Sie Ihre Beratung und entdecken Sie den Unterschied persönlicher Expertise.", btn: "Termin buchen", call: "Anrufen" },
+      contact: { title: "Kontakt", address: "Złotoryjska 134/2, 59-220 Legnica", phone: "Telefon", hours: "Öffnungszeiten", hoursVal: "Mo–Fr: 9:00 – 19:00\nSa: 9:00 – 15:00\nSo: Geschlossen", directions: "Route planen", follow: "Folgen Sie uns" },
+      form: {
+        title: "Termin buchen", subtitle: "Füllen Sie das Formular aus — wir melden uns zur Bestätigung",
+        name: "Vor- und Nachname", phone: "Telefon", email: "E-Mail (optional)", service: "Leistung", date: "Wunschdatum", time: "Wunschzeit", message: "Weitere Hinweise",
+        submit: "Anfrage senden", sending: "Wird gesendet...",
+        success: "Danke! Wir melden uns bald.", error: "Es ist ein Fehler aufgetreten. Bitte erneut versuchen oder anrufen.",
+        choose: "Leistung wählen",
+      },
+      footer: { rights: "Alle Rechte vorbehalten.", tagline: "Friseursalon • Legnica" },
+    },
+  },
+  ua: {
+    translation: {
+      nav: { home: "Головна", services: "Послуги", expert: "Експерт", gallery: "Галерея", reviews: "Відгуки", contact: "Контакти", book: "Записатися", call: "Подзвонити" },
+      hero: {
+        eyebrow: "Перукарський салон • Легніца",
+        title: "Волосся, яке Ви полюбите щодня",
+        subtitle: "Професійне фарбування, точні стрижки і персональні трансформації — створені для Вас.",
+        cta1: "Записатися на візит", cta2: "Подзвонити зараз",
+        trust1: "Оцінено задоволеними клієнтками", trust2: "Індивідуальні консультації", trust3: "Професійна експертиза",
+      },
+      why: {
+        title: "Чому клієнтки обирають Michelle", subtitle: "Три речі, які виділяють наш салон",
+        c1t: "Індивідуальні консультації", c1d: "Спочатку слухаємо — потім створюємо образ саме для Вас.",
+        c2t: "Експертне фарбування", c2d: "Гарний, стійкий колір, підібраний під Ваші риси і стиль життя.",
+        c3t: "Здорове волосся", c3d: "Техніки та поради, що зберігають здоров'я волосся надовго.",
+      },
+      expert: {
+        eyebrow: "Знайомтесь з експертом", title: "Досвід, якому можна довіряти",
+        body: "Клієнтки цінують Алесю за професіоналізм, глибокі знання про догляд за волоссям і результати, що залишаються красивими тижнями після візиту.",
+        b1: "Спеціалістка фарбування", b2: "Точні стрижки", b3: "Консультація здоров'я волосся", b4: "Персональні поради зі стилізації",
+        cta: "Записатися на консультацію",
+      },
+      services: {
+        title: "Послуги", subtitle: "Кожна послуга починається з розмови",
+        s1t: "Стрижки", s1d: "Точні стрижки, створені під Ваші риси та стиль життя.",
+        s2t: "Фарбування", s2d: "Авторські формули кольорів і професійні техніки.",
+        s3t: "Трансформації", s3d: "Коригування кольору та повна зміна образу.",
+        s4t: "Консультація з догляду", s4d: "Професійні поради під тип волосся та цілі.",
+        book: "Записатися",
+      },
+      gallery: { title: "Наші результати", subtitle: "Справжні трансформації з нашого салону", all: "Усі", color: "Фарбування", salon: "Салон", video: "Відео" },
+      reviews: { title: "Клієнтки люблять свої результати", subtitle: "Справжні відгуки наших клієнток", stats1: "98% задоволення", stats2: "Сотні трансформацій", stats3: "Довіра жінок Легніци" },
+      cta: { title: "Готові до трансформації волосся?", subtitle: "Запишіться на консультацію і відчуйте різницю персональної експертизи.", btn: "Записатися", call: "Подзвонити" },
+      contact: { title: "Контакти", address: "Złotoryjska 134/2, 59-220 Legnica", phone: "Телефон", hours: "Години роботи", hoursVal: "Пн–Пт: 9:00 – 19:00\nСб: 9:00 – 15:00\nНд: Зачинено", directions: "Прокласти маршрут", follow: "Слідкуйте за нами" },
+      form: {
+        title: "Записатися на візит", subtitle: "Заповніть форму — ми передзвонимо для підтвердження",
+        name: "Ім'я та прізвище", phone: "Телефон", email: "Email (необов'язково)", service: "Послуга", date: "Бажана дата", time: "Бажана година", message: "Додаткова інформація",
+        submit: "Надіслати", sending: "Надсилання...",
+        success: "Дякуємо! Зв'яжемося з Вами найближчим часом.", error: "Сталася помилка. Спробуйте ще раз або зателефонуйте.",
+        choose: "Оберіть послугу",
+      },
+      footer: { rights: "Усі права захищено.", tagline: "Перукарський салон • Легніца" },
+    },
+  },
+};
+
+i18n.use(initReactI18next).init({
+  resources,
+  lng: localStorage.getItem("mhs-lang") || "pl",
+  fallbackLng: "pl",
+  interpolation: { escapeValue: false },
+});
+
+export default i18n;
