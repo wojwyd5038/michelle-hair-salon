@@ -11,7 +11,7 @@ const PHONE_PRIMARY = "+48518829911";
 const PHONE_DISPLAY = "518 829 911";
 const PHONE_SECONDARY_DISPLAY = "793 392 944";
 const INSTAGRAM_URL = "https://instagram.com/_michellehairsalon";
-const FACEBOOK_URL = "https://facebook.com/Michelle-Hair-Salon";
+const FACEBOOK_URL = "https://www.facebook.com/profile.php?id=100067350722349";
 const WHATSAPP_URL = `https://wa.me/48518829911`;
 const ADDRESS = "Złotoryjska 134/2, 59-220 Legnica";
 const MAPS_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Michelle Hair Salon, " + ADDRESS)}`;
